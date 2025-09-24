@@ -1,0 +1,143 @@
+
+Guías de Prácticas de Laboratorio	Identificación:
+GL-AA-F-1
+	Número de Páginas:
+5
+	Revisión No.:
+2
+	Fecha Emisión:
+2018/01/31
+
+LABORATORIO DE COMUNICACIONES
+
+
+BASES DE DATOS
+
+
+Elaborado por:
+
+
+I.E. Juan Ricardo Clavijo Mendoza Msc.
+
+I.E. Daniel Eduardo Ávila Velandia Ph.D.
+
+Docente
+Programa Ing. en Mecatrónica	Revisado por:
+
+
+I.E. Juan Ricardo Clavijo Mendoza MSc. 
+
+Jefe de área de Electrónica del programa de Ingeniería Mecatrónica 
+
+
+I.E. Hector Guillermo Parra Ph.D.
+
+Jefe de área de Electrónica del programa de Ingeniería Mecatrónica - Campus
+
+ 	Aprobado por:
+
+
+I.E. Darío Amaya Hurtado Ph.D. 
+
+Director del programa de Ingeniería Mecatrónica     
+ 
+
+
+
+
+
+ 
+
+Control de Cambios
+
+
+Descripción del Cambio	Justificación del Cambio	Fecha de Elaboración / Actualización
+Actualización Guía	Actualización de las guías de laboratorio, al cambiar algunas temáticas del contenido de la asignatura	11-08-2022
+Actualización Guía	Actualización de la guía	1-08-2023
+
+Actualización Guía	Actualización de la guía	16-01-2024
+
+Actualización Guía	Ajuste de las temáticas acordes a los cambios de contenido.	10-12-2024
+Actualización Guía	Ajuste de temas y tiempos de trabajo	09-06-2025
+Actualización	Revisión de materiales	17-07-2025
+		
+
+ 
+
+1.	FACULTAD O UNIDAD ACADÉMICA: INGENIERÍA
+
+2.	PROGRAMA: INGENIERÍA EN MECATRÓNICA
+
+3.	ASIGNATURA: LABORATORIO DE COMUNICACIONES
+
+4.	SEMESTRE: SEPTIMO
+
+5.	OBJETIVOS:
+
+•	Diseñar e implementar un sistema de control PID para una variable física análoga de dinámica lenta, utilizando un microcontrolador (ESP32 o Raspberry Pi), que registre datos en una base de datos SQL y permita la visualización y supervisión remota mediante una interfaz web. 
+
+6.	MATERIALES, REACTIVOS, INSTRUMENTOS, SOFTWARE, HARDWARE O EQUIPOS DEL LABORATORIO: 
+
+DESCRIPCIÓN	CANTIDAD	UNIDAD DE MEDIDA
+Computador	2	Unidad
+
+
+7.	MATERIALES, REACTIVOS, INSTRUMENTOS, SOFTWARE, HARDWARE O EQUIPOS DEL ESTUDIANTE: 
+
+DESCRIPCIÓN	CANTIDAD	UNIDAD DE MEDIDA
+Computador	1	Unidad
+Software XAMPP	1	Unidad
+ESP32 / EPI	1	Unidad
+Planta de control	1	Unidad
+
+
+8.	PRECAUCIONES CON LOS MATERIALES, REACTIVOS, INSTRUMENTOS Y EQUIPOS A UTILIZAR:
+
+No debe ingerir ningún tipo de líquido durante su estancia en el laboratorio y por ende durante el desarrollo de la práctica.
+
+Se debe cumplir con todas las precauciones que se indican en el Laboratorio donde se desarrolla la práctica.
+
+9.	PROCEDIMIENTO, MÉTODO O ACTIVIDADES:
+
+Diseñe e implemente un sistema de control para una variable física de tipo análogo (como temperatura, velocidad, posición, nivel, etc.), seleccionando una cuya dinámica sea relativamente lenta para facilitar el registro y análisis de datos en tiempo real.
+
+Defina un rango de operación adecuado para la variable seleccionada y establezca un punto de referencia (setpoint) dentro de ese rango.
+
+Implemente un algoritmo de control PID en una plataforma de hardware (ESP32 o Raspberry Pi) para mantener la variable controlada en el valor deseado.
+
+Registre en una base de datos SQL tanto el valor actual de la variable como el Setpoint, junto con las marcas de tiempo correspondientes. Estos registros deben permitir trazabilidad, monitoreo y análisis posterior.
+
+Diseñe una interfaz web accesible desde navegador, que cumpla las siguientes funciones:
+
+•	Visualizar en tiempo real el estado actual de la variable controlada y el valor del setpoint.
+
+•	Mostrar una gráfica histórica en tiempo real de los últimos 5 minutos, actualizada automáticamente.
+
+•	Posibilidad opcional de ajustar el setpoint desde la web.
+
+Determine una frecuencia de muestreo adecuada que permita representar correctamente la evolución de la variable sin sobrecargar el sistema, y que garantice la estabilidad y el rendimiento del lazo de control PID.
+
+La solución debe contemplar tanto el diseño del sistema embebido como el desarrollo del backend de la base de datos y el frontend de visualización, asegurando una correcta integración entre los componentes. Documente sus resultados en un informe IEEE.
+
+ 
+Figura 1, Diseño Pictórico.
+
+10.	RESULTADOS ESPERADOS:
+
+Diseño y configuración del sistema físico de control, incluyendo selección de la variable análoga, definición del rango de operación y acondicionamiento de señal si es necesario.
+
+Implementación funcional del algoritmo de control PID en una plataforma embebida, ajustado para mantener la variable controlada en el punto de consigna con estabilidad.
+
+Adquisición y almacenamiento eficiente de datos de la variable controlada y del setpoint en una base de datos SQL, con registros en tiempo real y marcas de tiempo adecuadas.
+
+Desarrollo de una interfaz web que permita: 
+•	Visualizar el estado actual de la variable y de la referencia o setpoint.
+•	Mostrar una gráfica en tiempo real de los últimos 5 minutos.
+•	(Opcional) Ajustar el setpoint de manera remota.
+
+Determinación y aplicación de una frecuencia de muestreo óptima que garantice tanto la calidad del control como la correcta representación de los datos en la interfaz.
+
+Entrega de un informe técnico bajo el formato IEEE, que documente el diseño, la implementación, los resultados experimentales, las dificultades enfrentadas y las conclusiones del trabajo.
+
+11.	CRITERIO DE EVALUACIÓN A LA PRESENTE PRÁCTICA:
+Los criterios de evaluación estarán definidos en la rúbrica correspondiente a esta práctica, la cual será entregada por el docente de laboratorio junto con esta guía.
